@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/data/
+/demo/
+/out/
+/checkpoints/
+/archived_predictions/
+/settings/
+/results/
+/new_predictions/
